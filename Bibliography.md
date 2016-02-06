@@ -44,6 +44,7 @@ Crowd-sourced transcription of notebooks for occurences
 **Releasing the content of taxonomic papers: solutions to access and
 data mining**
 http://biodiversity.cs.cf.ac.uk/bncod/LyalAndWeitzman.pdf
+INNOTAXA text -> XML system for finding taxonomic information in papers
 
 # G "pca of text"
 
@@ -52,3 +53,21 @@ https://www.clear.rice.edu/comp130/12spring/pca/pca_prep.shtml
 
 **Sparse PCA for Text Corpus Summarization and Exploration**
 http://gawalt.com/brian/resources/TextEDAviaSparsePCA.pdf
+
+# GS "text mining trait"
+
+**Integration of text- and data-mining using ontologies successfully selects disease gene candidates**
+http://nar.oxfordjournals.org/content/33/5/1544.short
+
+**The HandBook of Data Mining**
+http://sutlib2.sut.ac.th/sut_contents/H87255.pdf
+
+**A Survey of Clustering Data Mining Techniques**
+http://link.springer.com/chapter/10.1007/3-540-28349-8_2
+
+# GS "text mining trait specimen"
+
+**Enriched biodiversity data as a resource and service**
+http://bdj.pensoft.net/articles.php?id=1125
+Hackathon report - one goal of extracting plant traits into an ontology from digitized floras - more ontologies and EQ 
+discussion - ENVO - https://github.com/flora-phenotype-ontology/flopoontology
