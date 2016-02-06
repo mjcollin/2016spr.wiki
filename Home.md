@@ -1,0 +1,12 @@
+ML-oriented Ideas
+
+1. If going to do ML based on images, have to use NN - otherwise have to decide what features to use w/ SVM and SVM is not typical of image classification these days.
+
+
+## What labels are of interest to determine from collection images? 
+AC:
+ ac:taxonCount, ac:subjectPart, dwc:sex, dwc:lifeStage, ac:subjectOrientation
+
+Example of query for value distribution: http://search.idigbio.org/v2/summary/top/media/?top_fields=[%22data.ac:subjectOrientation%22]&count=100
+
+Example of query for how many exist: http://search.idigbio.org/v2/search/media/?mq={%22data.ac:subjectOrientation%22:{%22type%22:%22exists%22}}
