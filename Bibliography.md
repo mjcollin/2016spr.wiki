@@ -26,3 +26,6 @@ SQL queries looking for the string "unknown" to idenify knowledge gaps.
 http://www.sciencedirect.com/science/article/pii/S0169534711003247
 Rob, Nico, Page advocacy - 2011 view of their grand goals
 
+**Descriptive Taxonomy - The present and future value of floras for functional ecologists**
+https://books.google.com/books?hl=en&lr=&id=6T6iBQAAQBAJ&oi=fnd&pg=PA44&dq=text+mining+gbif&ots=zRKE2jFBB3&sig=xb9xFg42_W-vl1XqScDQRvtCKzs#v=onepage&q&f=false
+PCA for text. Idea of clustering [species,occurences] on traits, idea of graphical comparison of multiple sources for trait across species.
