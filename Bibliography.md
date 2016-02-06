@@ -1,4 +1,4 @@
-GS "text mining gbif"
+# GS "text mining gbif"
 
 **From taxonomic literature to cybertaxonomic content**
 http://bmcbiol.biomedcentral.com/articles/10.1186/1741-7007-10-87
@@ -28,4 +28,27 @@ Rob, Nico, Page advocacy - 2011 view of their grand goals
 
 **Descriptive Taxonomy - The present and future value of floras for functional ecologists**
 https://books.google.com/books?hl=en&lr=&id=6T6iBQAAQBAJ&oi=fnd&pg=PA44&dq=text+mining+gbif&ots=zRKE2jFBB3&sig=xb9xFg42_W-vl1XqScDQRvtCKzs#v=onepage&q&f=false
-PCA for text. Idea of clustering [species,occurences] on traits, idea of graphical comparison of multiple sources for trait across species.
+Analyizing flora to get estimates for diversity, PCA for text. Idea of clustering [species,occurences] on traits, idea of graphical comparison of multiple sources for trait across species.
+
+**Data management aspects of public engagement with biodiversity documentation**
+https://peerj.com/preprints/992/
+https://peerj.com/preprints/992.pdf
+Reference to "From documents to datasets: A MediaWiki-based method of annotating and
+extracting species observations in century-old field notebooks"
+
+**From documents to datasets: A MediaWiki-based method of annotating and
+extracting species observations in century-old field notebooks**
+http://zookeys.pensoft.net/articles.php?id=2909
+Crowd-sourced transcription of notebooks for occurences
+
+**Releasing the content of taxonomic papers: solutions to access and
+data mining**
+http://biodiversity.cs.cf.ac.uk/bncod/LyalAndWeitzman.pdf
+
+# G "pca of text"
+
+**Preparing Text Data for PCA Analysis**
+https://www.clear.rice.edu/comp130/12spring/pca/pca_prep.shtml
+
+**Sparse PCA for Text Corpus Summarization and Exploration**
+http://gawalt.com/brian/resources/TextEDAviaSparsePCA.pdf
