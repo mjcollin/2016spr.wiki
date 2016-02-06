@@ -15,4 +15,4 @@ Example of query for value distribution: http://search.idigbio.org/v2/summary/to
 
 Example of query for how many exist: http://search.idigbio.org/v2/search/media/?mq={%22data.ac:subjectOrientation%22:{%22type%22:%22exists%22}}
 
-Not a whole lot there either in terms of AC fields or in terms of training data.
+Not a whole lot there either in terms of AC fields or in terms of training data. Most of the training data is either herbarium sheets or fly images from Morphbank so herbarium sheets and wings are realisticly all we could train to find. Herbarium sheets are pretty trivial - taxonomy would be a simple proxy - and wings isn't that interesting of a scientific question.
