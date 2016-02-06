@@ -6,8 +6,8 @@
 ## What labels are of interest to determine from collection images? 
 AC:
 |   |    ac:taxonCount | ac:subjectPart | dwc:sex | dwc:lifeStage | ac:subjectOrientation |
-| # |    65181 | | | |
-| Values| herbarium specimen dorsal ventral lateral left right anterior posterior unspecifed (>1000) | | | |
+| # |    65181 | | | | |
+| Values| herbarium specimen dorsal ventral lateral left right anterior posterior unspecifed (>1000) | | | | |
 
 Example of query for value distribution: http://search.idigbio.org/v2/summary/top/media/?top_fields=[%22data.ac:subjectOrientation%22]&count=100
 
