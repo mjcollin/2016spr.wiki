@@ -5,7 +5,12 @@
 
 ## What labels are of interest to determine from collection images? 
 AC:
-|   |    ac:taxonCount | ac:subjectPart | dwc:sex | dwc:lifeStage | ac:subjectOrientation |
+
+|     | ac:taxonCount | ac:subjectPart | dwc:sex | dwc:lifeStage | ac:subjectOrientation |
+| --- | ------------- | -------------- | ------- | ------------- | --------------------- | 
+
+
+ 
 | # |    65181 | | | | |
 | Values| herbarium specimen dorsal ventral lateral left right anterior posterior unspecifed (>1000) | | | | |
 
