@@ -8,9 +8,6 @@ AC:
 
 |     | ac:taxonCount | ac:subjectPart | dwc:sex | dwc:lifeStage | ac:subjectOrientation |
 | --- | ------------- | -------------- | ------- | ------------- | --------------------- | 
-
-
- 
 | # |    65181 | | | | |
 | Values| herbarium specimen dorsal ventral lateral left right anterior posterior unspecifed (>1000) | | | | |
 
