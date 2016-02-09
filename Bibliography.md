@@ -71,3 +71,6 @@ http://link.springer.com/chapter/10.1007/3-540-28349-8_2
 http://bdj.pensoft.net/articles.php?id=1125
 Hackathon report - one goal of extracting plant traits into an ontology from digitized floras - more ontologies and EQ 
 discussion - ENVO - https://github.com/flora-phenotype-ontology/flopoontology - openNLP code examples of ontologies and matching
+
+
+https://www.researchgate.net/post/Text_mining_and_Data_mining
