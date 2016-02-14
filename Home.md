@@ -19,4 +19,9 @@ Not a whole lot there either in terms of AC fields or in terms of training data.
 
 # Text mining ideas
 
-The classic of finding trait data from comments and free text. 1.4M records have dwc:fieldNotes filled out. Doesn't have an ML component. There are existing ontologies to map to. Need some good data sciencey angle though; just basic joining at this point. Need more knowledge of the challenges of the methodology. Will likely have to limit in taxonomic scope.
+The classic of finding trait data from comments and free text. 1.4M records have dwc:fieldNotes filled out. Doesn't have an ML component? There are existing ontologies to map to. Need some good data sciencey angle though; just basic joining at this point. Need more knowledge of the challenges of the methodology. Will likely have to limit in taxonomic scope.
+
+Possible ML component might include adjusting stop words, which ontology, and other text mining parameters to try to make the attribute and value more likely to be right. Would be interesting to then cluster the parameters but other known values, like taxonomy or collector, to be able to tell up front how best to examine field.
+
+The dwc:dynamicProperties field is also data-rich (~4M records w/ values) but that's much more of a parsing issue. People have really tried to express data as attribute:value. There is some question as to what the attribute is for some things and the formatting is inconsistent though so canonicalization into JSON would be useful.
+
