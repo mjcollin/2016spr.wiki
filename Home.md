@@ -25,3 +25,4 @@ Possible ML component might include adjusting stop words, which ontology, and ot
 
 The dwc:dynamicProperties field is also data-rich (~4M records w/ values) but that's much more of a parsing issue. People have really tried to express data as attribute:value. There is some question as to what the attribute is for some things and the formatting is inconsistent though so canonicalization into JSON would be useful.
 
+word2vec with corpus being a grouping like taxonomy or geographic extent
