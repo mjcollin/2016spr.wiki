@@ -1,3 +1,5 @@
+Need flattener: recursive indexing based on metadata endpoint keys translated to nice key names. Write tests with example JSON structure first.
+
 An example record as returned from ES:
 
 <pre>
