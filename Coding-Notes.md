@@ -1,5 +1,6 @@
 An example record as returned from ES:
 
+<pre>
 (u'8604e60c-3e5c-4b1d-b707-2aa7e8ac9899',
 {
    u'family':u'sapindaceae juss.',
@@ -92,3 +93,4 @@ An example record as returned from ES:
    u'genus':u'acer',
    u'eventdate':u'1957-08-04'
 })
+</pre>
