@@ -76,3 +76,5 @@ discussion - ENVO - https://github.com/flora-phenotype-ontology/flopoontology - 
 https://www.researchgate.net/post/Text_mining_and_Data_mining
 
 # Safari - The Text Mining Handbook 2006 Feldman
+
+# Manu Konchandy's Text Mining Application or Linoff and Berry's Data Mining Techniques
