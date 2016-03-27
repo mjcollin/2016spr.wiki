@@ -75,12 +75,15 @@ discussion - ENVO - https://github.com/flora-phenotype-ontology/flopoontology - 
 
 https://www.researchgate.net/post/Text_mining_and_Data_mining
 
-# The Text Mining Handbook 2006 Feldman - PDF
+# Books
+
+**The Text Mining Handbook 2006 Feldman** - PDF
 Overview level material according to Amazon- Defining
 
-# Manu Konchandy's Text Mining Application 
+**Manu Konchandy's Text Mining Application**
 Haven't looked at yet, older too
 
-# Linoff and Berry's Data Mining Techniques: For Marketing, Sales, and Customer Relationship Management, Third Edition - Safari only
+**Linoff and Berry's Data Mining Techniques: For Marketing, Sales, and Customer Relationship Management, Third Edition **Safari only
 
-# Mining the Social Web - Russell 2011 - PDF
+**Mining the Social Web - Russell 2014 2nd Edition** - PDF
+Well reviewed
