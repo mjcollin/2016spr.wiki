@@ -79,6 +79,7 @@ https://www.researchgate.net/post/Text_mining_and_Data_mining
 
 **The Text Mining Handbook 2006 Feldman** - PDF
 Overview level material according to Amazon- Defining
+p9. "Text mining’s methods of pattern analysis seek to discover co-occurrence relationships between concepts as reflected by the totality of the corpus at hand."
 
 **Manu Konchandy's Text Mining Application**
 Haven't looked at yet, older too
