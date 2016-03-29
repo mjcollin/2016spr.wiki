@@ -88,3 +88,6 @@ Haven't looked at yet, older too
 
 **Mining the Social Web - Russell 2014 2nd Edition** - PDF
 Well reviewed
+
+**NLTK book**
+http://www.nltk.org/book/
