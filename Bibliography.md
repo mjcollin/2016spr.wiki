@@ -89,5 +89,8 @@ Haven't looked at yet, older too
 **Mining the Social Web - Russell 2014 2nd Edition** - PDF
 Well reviewed
 
-**NLTK book**
+**NLTK Python library book**
 http://www.nltk.org/book/
+
+**Stanford IR book**
+http://nlp.stanford.edu/IR-book/
