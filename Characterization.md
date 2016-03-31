@@ -12,3 +12,5 @@
 What number of documents are labeled with concepts? Conditional proportions too for multiple concept relationships. What concepts are most likely to be found in notes? Compare and contrast contents of fields, different facets. -- Requires that we can label concepts of course. Concepts have hiearcy -> "taxonomoy", "determination", "genus", can we make statements about the proportion of different levels? What concepts appear together most frequently? What concepts are most strongly associated> (Not the same Q).
 
 Cosine similarity clustering - can we find correlations between clusters and other fields like collection code or taxonomic group? Would give good ideas for faceting?
+
+n-grams as basis for pulling out concepts - replace numbers with NUMBER token
