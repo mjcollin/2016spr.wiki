@@ -93,6 +93,10 @@ https://www.researchgate.net/post/Text_mining_and_Data_mining
 
 **Ontology matching: A literature review**
 http://disi.unitn.it/~p2p/RelatedWork/Matching/Cerdeira-Ontology%20Matching-2015.pdf
+
+**Using Domain-Specific Verbs for Term Classification**
+http://www.aclweb.org/anthology/W03-1303
+
 # Books
 
 **The Text Mining Handbook 2006 Feldman** - PDF
