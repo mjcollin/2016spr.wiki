@@ -72,7 +72,16 @@ http://bdj.pensoft.net/articles.php?id=1125
 Hackathon report - one goal of extracting plant traits into an ontology from digitized floras - more ontologies and EQ 
 discussion - ENVO - https://github.com/flora-phenotype-ontology/flopoontology - openNLP code examples of ontologies and matching
 
+# GS "mapping entity to ontology"
 
+**Ontology Matching**
+http://book.ontologymatching.org/glossary.html
+
+**Using Bayesian decision for ontology mapping**
+http://www.websemanticsjournal.org/index.php/ps/article/viewFile/102/100
+
+**A Concept Hierarchy based Ontology Mapping Approach**
+http://www.cs.qub.ac.uk/~W.Liu/KSEM10Onto.pdf
 https://www.researchgate.net/post/Text_mining_and_Data_mining
 
 # Books
