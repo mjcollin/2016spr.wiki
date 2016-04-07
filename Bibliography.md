@@ -76,14 +76,23 @@ discussion - ENVO - https://github.com/flora-phenotype-ontology/flopoontology - 
 
 **Ontology Matching**
 http://book.ontologymatching.org/glossary.html
+"Mapping" is what we want - math definition, entity to at most one concept
 
 **Using Bayesian decision for ontology mapping**
 http://www.websemanticsjournal.org/index.php/ps/article/viewFile/102/100
 
 **A Concept Hierarchy based Ontology Mapping Approach**
 http://www.cs.qub.ac.uk/~W.Liu/KSEM10Onto.pdf
+
+**Ontology Matching: A Machine Learning Approach**
+http://homes.cs.washington.edu/~pedrod/papers/hois.pdf
+Book chapter w/ background and motivation
+
+---------
 https://www.researchgate.net/post/Text_mining_and_Data_mining
 
+**Ontology matching: A literature review**
+http://disi.unitn.it/~p2p/RelatedWork/Matching/Cerdeira-Ontology%20Matching-2015.pdf
 # Books
 
 **The Text Mining Handbook 2006 Feldman** - PDF
