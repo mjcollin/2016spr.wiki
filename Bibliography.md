@@ -116,3 +116,15 @@ http://www.nltk.org/book/
 
 **Stanford IR book**
 http://nlp.stanford.edu/IR-book/
+
+
+# Clustering Topics
+
+**Detecting clustered vs unclustered**
+https://www.quora.com/How-can-I-detect-if-my-dataset-is-clustered-or-unclustered-i-e-forming-one-single-cluster
+
+**Choosing k**
+https://www.quora.com/How-can-we-choose-a-good-K-for-K-means-clustering
+
+**Selection of k in k-means clustering**
+https://www.ee.columbia.edu/~dpwe/papers/PhamDN05-kmeans.pdf
