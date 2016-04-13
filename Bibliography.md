@@ -88,6 +88,9 @@ http://www.cs.qub.ac.uk/~W.Liu/KSEM10Onto.pdf
 http://homes.cs.washington.edu/~pedrod/papers/hois.pdf
 Book chapter w/ background and motivation
 
+**Matching/searching service API**
+http://www.ebi.ac.uk/ols/beta/docs/api
+
 ---------
 https://www.researchgate.net/post/Text_mining_and_Data_mining
 
