@@ -131,3 +131,8 @@ https://www.quora.com/How-can-we-choose-a-good-K-for-K-means-clustering
 
 **Selection of k in k-means clustering**
 https://www.ee.columbia.edu/~dpwe/papers/PhamDN05-kmeans.pdf
+
+
+http://nlp.stanford.edu/IR-book/html/htmledition/choosing-what-kind-of-classifier-to-use-1.html
+
+http://blog.echen.me/2011/04/27/choosing-a-machine-learning-classifier/
